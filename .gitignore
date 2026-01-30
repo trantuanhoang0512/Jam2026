@@ -1,2 +1,6 @@
 jam2026.sln
 ProjectSettings/SceneTemplateSettings.json
+Library/
+Logs/
+Temp/
+UserSettings/
