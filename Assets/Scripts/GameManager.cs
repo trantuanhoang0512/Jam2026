@@ -17,7 +17,6 @@ public class GameManager : MonoBehaviour
 		currentState = newState;
 		switch (newState)
 		{
-			case GameState.Waiting: HandleWaiting(); break;
 			case GameState.Investigation: HandleInvestigation(); break;
 		}
 	}

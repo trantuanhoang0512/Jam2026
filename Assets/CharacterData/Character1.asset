@@ -17,5 +17,8 @@ MonoBehaviour:
   occupation: Worker
   visual: {fileID: -558271561, guid: ca6140d4d0e018e428e0f7844df21825, type: 3}
   isGuilty: 0
-  truthSpeech: 
-  lieSpeech: 
+  truthSpeechs:
+  - "\u0110\u1ECBt m\u1EB9 \u0111\xFAng l\xE0 th\u1EBF"
+  - "\u0110\xE9o ph\u1EA3i \u0111\xE2u"
+  - "\u0111\u1ECBt m\u1EB9 m\xE0y"
+  lieSpeechs: []
