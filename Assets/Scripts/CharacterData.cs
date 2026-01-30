@@ -7,6 +7,8 @@ public class CharacterData : ScriptableObject
 	public string charName; // Tránh trùng tên với biến 'name' mặc định của Object
 	public int age;
 	public string occupation;
+	public string hobby;
+	public string marrieCondition;
 	public Sprite visual;
 	public bool isGuilty;
 
