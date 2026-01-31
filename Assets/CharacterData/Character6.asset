@@ -12,13 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e161d1abb1ac4ba4895de278670f0b50, type: 3}
   m_Name: Character6
   m_EditorClassIdentifier: 
-  charName: "Tr\u1EA7n Qu\u1ED1c Huy"
-  birthDay: 01/01/1980
-  address: "Nh\xE0 s\u1ED1 9, \u0111\u01B0\u1EDDng L\xEA Du\u1EA9n"
+  charName: "Tr\u1EA7n Qu\u1ED1c Tu\u1EA5n"
+  birthDay: 03/04/1982
+  address: "Nh\xE0 \u1EDF Nguy\u1EC5n Tr\xE3i"
   occupation: "T\xE0i x\u1EBF taxi"
   hobby: "Nghe radio \u0111\xEAm"
-  marrieCondition: 1
-  nameOfSoulmate: "V\u0169 Th\u1ECB H\u1EA1nh"
+  marrieCondition: 0
+  nameOfSoulmate: 
+  pet: "Ch\xF3 nh\u1ECF, hay ch\u1EA1y quanh nh\xE0"
+  fear: "S\u1EE3 ng\u01B0\u1EDDi l\u1EA1 v\xE0o nh\xE0 kh\xF4ng b\xE1o tr\u01B0\u1EDBc"
   visual: {fileID: -1616292143, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
   eye: {fileID: 1954379421, guid: 99263a1a52502d84c8286ff0f06622d9, type: 3}
   mouth: {fileID: 1832490535, guid: 13c2780147346144bb3cf08defeacbd4, type: 3}
@@ -27,16 +29,10 @@ MonoBehaviour:
   - "T\xF4i l\xE0 Tr\u1EA7n Qu\u1ED1c Huy."
   - "T\xF4i l\xE0 Tr\u1EA7n Qu\u1ED1c Huy.T\xF4i sinh ng\xE0y m\xF9ng m\u1ED9t th\xE1ng
     m\u1ED9t n\u0103m 1980."
-  - "T\xF4i \u1EDF nh\xE0 s\u1ED1 9 tr\xEAn \u0111\u01B0\u1EDDng L\xEA Du\u1EA9n."
+  - "T\xF4i \u1EDF nh\xE0 s\u1ED1 9 tr\xEAn \u0111\u01B0\u1EDDng Nguy\u1EC5n Tr\xE3i."
   - "T\xF4i ch\u1EA1y taxi, th\u01B0\u1EDDng l\xE0 ca t\u1ED1i."
   - "T\xF4i hay nghe radio v\xE0o ban \u0111\xEAm."
-  - "T\xF4i \u0111\xE3 c\xF3 gia \u0111\xECnh r\u1ED3i."
-  - "V\u1EE3 t\xF4i t\xEAn l\xE0 V\u0169 Th\u1ECB H\u1EA1nh."
-  lieSpeechs:
-  - "T\xF4i l\xE0 Tr\u1EA7n V\u0103n Huy."
-  - "T\xF4i sinh n\u0103m 1981."
-  - "T\xF4i \u1EDF cu\u1ED1i \u0111\u01B0\u1EDDng L\xEA Du\u1EA9n."
-  - "T\xF4i l\xE1i xe t\u1EA3i \u0111\u01B0\u1EDDng d\xE0i."
-  - "T\xF4i th\xEDch xem phim khuya."
-  - "T\xF4i v\u1EABn s\u1ED1ng m\u1ED9t m\xECnh."
-  - "V\u1EE3 t\xF4i t\xEAn l\xE0 Lan."
+  - "T\xF4i ch\u01B0a c\xF3 gia \u0111\xECnh r\u1ED3i."
+  - "T\xF4i ch\u01B0a c\xF3 v\u1EE3."
+  - "Nh\xE0 t\xF4i c\xF3 nu\xF4i m\u1ED9t con ch\xF3 nh\u1ECF."
+  - "T\xF4i s\u1EE3 g\u1EB7p nh\u1EEFng chuy\u1EC7n b\u1EA5t ng\u1EDD."
