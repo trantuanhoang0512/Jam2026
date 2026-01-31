@@ -2,7 +2,7 @@
 using UnityEngine.UI;
 using System.Collections.Generic;
 
-public class UIManager : MonoBehaviour
+public class UIManager : Singleton<UIManager>
 {
 	[Header("UI Panels")]
 	public RectTransform firstUi;
@@ -10,6 +10,7 @@ public class UIManager : MonoBehaviour
 	public RectTransform eyeCheckUI;
 	public RectTransform mounthCheckUI;
 	public RectTransform infoUI;
+	public Text diaText;
 
 	public void OnclickIdentity()
 	{
@@ -37,6 +38,15 @@ public class UIManager : MonoBehaviour
 		mounthCheckUI.gameObject.SetActive(false);
 		firstUi.gameObject.SetActive(true);
 		infoUI.gameObject.SetActive(true);
+	}
+	public void ResetUI()
+	{
+		firstUi.gameObject.SetActive(true);
+		askUI.gameObject.SetActive(false);
+		eyeCheckUI.gameObject.SetActive(false);
+		mounthCheckUI.gameObject.SetActive(false);
+		infoUI.gameObject.SetActive(true);
+		diaText.text = "";
 	}
 
 }

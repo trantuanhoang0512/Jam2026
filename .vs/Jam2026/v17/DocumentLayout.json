@@ -1,10 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "F:\\Jam2026\\",
+  "WorkspaceRootPath": "D:\\UnityGame\\Jam2026\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2BF5F74D-5B0C-E2CE-485D-78B9436E5055}|Assembly-CSharp.csproj|f:\\jam2026\\assets\\scripts\\singleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2BF5F74D-5B0C-E2CE-485D-78B9436E5055}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\singleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2BF5F74D-5B0C-E2CE-485D-78B9436E5055}|Assembly-CSharp.csproj|d:\\unitygame\\jam2026\\assets\\scripts\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BF5F74D-5B0C-E2CE-485D-78B9436E5055}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BF5F74D-5B0C-E2CE-485D-78B9436E5055}|Assembly-CSharp.csproj|D:\\UnityGame\\Jam2026\\assets\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BF5F74D-5B0C-E2CE-485D-78B9436E5055}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BF5F74D-5B0C-E2CE-485D-78B9436E5055}|Assembly-CSharp.csproj|D:\\UnityGame\\Jam2026\\assets\\scripts\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BF5F74D-5B0C-E2CE-485D-78B9436E5055}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,15 +27,40 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Singleton.cs",
-              "DocumentMoniker": "F:\\Jam2026\\Assets\\Scripts\\Singleton.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Singleton.cs",
-              "ToolTip": "F:\\Jam2026\\Assets\\Scripts\\Singleton.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Singleton.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Title": "AudioManager.cs",
+              "DocumentMoniker": "D:\\UnityGame\\Jam2026\\Assets\\Scripts\\AudioManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\AudioManager.cs",
+              "ToolTip": "D:\\UnityGame\\Jam2026\\Assets\\Scripts\\AudioManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\AudioManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T19:58:12.477Z",
+              "WhenOpened": "2026-01-31T15:15:06.7Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UIManager.cs",
+              "DocumentMoniker": "D:\\UnityGame\\Jam2026\\Assets\\Scripts\\UIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UIManager.cs",
+              "ToolTip": "D:\\UnityGame\\Jam2026\\Assets\\Scripts\\UIManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UIManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:01:02.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameController.cs",
+              "DocumentMoniker": "D:\\UnityGame\\Jam2026\\Assets\\Scripts\\GameController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameController.cs",
+              "ToolTip": "D:\\UnityGame\\Jam2026\\Assets\\Scripts\\GameController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:00:59.526Z"
             }
           ]
         }
