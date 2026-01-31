@@ -19,6 +19,8 @@ MonoBehaviour:
   hobby: "Ch\u1EC9nh \u1EA3nh ngh\u1EC7 thu\u1EADt"
   marrieCondition: 0
   nameOfSoulmate: 
+  pet: "Ch\xF3 ta \u0111en, r\u1EA5t qu\u1EA5n tr\u1EBB con"
+  fear: "S\u1EE3 m\u1EA5t tr\xED nh\u1EDB"
   visual: {fileID: -1588374046, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
   eye: {fileID: -450684954, guid: 99263a1a52502d84c8286ff0f06622d9, type: 3}
   mouth: {fileID: 291709328, guid: 13c2780147346144bb3cf08defeacbd4, type: 3}
@@ -31,11 +33,7 @@ MonoBehaviour:
   - "T\xF4i th\xEDch ch\u1EC9nh s\u1EEDa \u1EA3nh theo phong c\xE1ch ngh\u1EC7 thu\u1EADt."
   - "T\xF4i hi\u1EC7n v\u1EABn \u0111\u1ED9c th\xE2n."
   - "T\xF4i ch\u01B0a k\u1EBFt h\xF4n."
-  lieSpeechs:
-  - "T\xF4i t\xEAn l\xE0 Nguy\u1EC5n Minh Ph\xFAc."
-  - "T\xF4i sinh n\u0103m 1993."
-  - "T\xF4i \u1EDF nh\xE0 m\u1EB7t \u0111\u1EA5t."
-  - "T\xF4i l\xE0m l\u1EADp tr\xECnh vi\xEAn."
-  - "T\xF4i th\xEDch quay vlog."
-  - "T\xF4i \u0111\xE3 c\xF3 v\u1EE3."
-  - "V\u1EE3 t\xF4i t\xEAn l\xE0 Lan."
+  - "Con ch\xF3 ta \u0111en nh\xE0 t\xF4i r\u1EA5t qu\u1EA5n tr\u1EBB con, th\u1EA5y
+    t\u1EE5i nh\u1ECF l\xE0 m\u1EEBng r\u1EE1 li\u1EC1n."
+  - "T\xF4i s\u1EE3 nh\u1EA5t l\xE0 m\u1ED9t ng\xE0y n\xE0o \u0111\xF3 m\xECnh qu\xEAn
+    h\u1EBFt m\u1ECDi th\u1EE9, k\u1EC3 c\u1EA3 ng\u01B0\u1EDDi th\xE2n."

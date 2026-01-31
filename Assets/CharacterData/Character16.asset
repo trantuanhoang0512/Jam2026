@@ -19,24 +19,20 @@ MonoBehaviour:
   hobby: "S\u1EEDa xe l\xFAc r\u1EA3nh"
   marrieCondition: 1
   nameOfSoulmate: "L\xEA Th\u1ECB Tuy\u1EBFt"
+  pet: "Ch\xF3 corgi, ch\xE2n ng\u1EAFn, ch\u1EA1y r\u1EA5t nhanh"
+  fear: "S\u1EE3 b\u1ECB r\u01B0\u1EE3t \u0111u\u1ED5i"
   visual: {fileID: 1815655584, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
-  eye: {fileID: 730628417, guid: 99263a1a52502d84c8286ff0f06622d9, type: 3}
-  mouth: {fileID: -1234253911, guid: 13c2780147346144bb3cf08defeacbd4, type: 3}
+  eye: {fileID: -344166281, guid: 99263a1a52502d84c8286ff0f06622d9, type: 3}
+  mouth: {fileID: 291709328, guid: 13c2780147346144bb3cf08defeacbd4, type: 3}
   isGuilty: 1
   truthSpeechs:
   - "T\xF4i l\xE0 Phan Nh\u1EADt Quang."
-  - "T\xF4i sinh ng\xE0y m\xF9ng ch\xEDn th\xE1ng ch\xEDn n\u0103m 1983."
+  - "T\xF4i sinh n\u0103m 1983."
   - "T\xF4i s\u1ED1ng \u1EDF c\u0103n nh\xE0 c\u1EA5p 4 cu\u1ED1i \u0111\u01B0\u1EDDng
     B\u1EDD K\xE8."
-  - "T\xF4i l\xE0m ngh\u1EC1 l\xE1i xe t\u1EA3i."
-  - "L\xFAc r\u1EA3nh t\xF4i hay t\u1EF1 s\u1EEDa xe c\u1EE7a m\xECnh."
+  - "T\xF4i l\xE0m vi\u1EC7c b\xE1n th\u1EDDi gian."
+  - "T\xF4i th\xEDch ng\u1EE7."
   - "T\xF4i \u0111\xE3 l\u1EADp gia \u0111\xECnh."
-  - "V\u1EE3 t\xF4i t\xEAn l\xE0 L\xEA Th\u1ECB Tuy\u1EBFt."
-  lieSpeechs:
-  - "T\xF4i t\xEAn l\xE0 Phan Quang Nh\u1EADt."
-  - "T\xF4i sinh n\u0103m 1985."
-  - "T\xF4i \u1EDF khu chung c\u01B0."
-  - "T\xF4i l\xE0m t\xE0i x\u1EBF taxi."
-  - "T\xF4i th\xEDch \u0111i c\xE2u c\xE1."
-  - "T\xF4i ch\u01B0a k\u1EBFt h\xF4n."
-  - "V\u1EE3 t\xF4i t\xEAn l\xE0 H\u1EA1nh."
+  - "V\u1EE3 t\xF4i t\xEAn l\xE0 Tuy\u1EBFt."
+  - "T\xF4i nu\xF4i m\u1ED9t con ch\xF3 nh\u1ECF ch\u1EA1y nhanh."
+  - "T\xF4i s\u1EE3 ai \u0111\xF3 l\xE9n gi\u1EBFt m\xECnh l\xFAc ng\u1EE7."
