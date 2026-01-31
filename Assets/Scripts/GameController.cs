@@ -9,7 +9,13 @@ public class GameController : Singleton<GameController>
 	[Header("UI References")]
 	public Image characterDisplay;
 	public Text nameText;
-	public Text infoText;
+	public Text birthDateText;
+	public Text addressText;
+	public Text occupationText;
+	public Text hobbyText;
+	public Text marrieConditionText;
+	public Text nameOfSoulmate;
+
 	public CharacterData currentCharacter;
 
 	[Header("UI References")]
@@ -35,15 +41,20 @@ public class GameController : Singleton<GameController>
 				Debug.Log("Câu trả lời " + i + ": " + preparedAnswers[i]);
 			}
 			characterDisplay.sprite = currentCharacter.visual;
-			nameText.text = "Tên: " + currentCharacter.name;
-			infoText.text = "Tuổi: " + currentCharacter.birthDay + "\nNghề: " + currentCharacter.occupation;
+			nameText.text = "Tên: " + currentCharacter.charName;
+			birthDateText.text = "Tuổi: " + currentCharacter.birthDay;
+			addressText.text = "Địa chỉ: " + currentCharacter.address;
+			occupationText.text = "Nghề nghiệp: " + currentCharacter.occupation;
+			hobbyText.text = "Sở thích: " + currentCharacter.hobby;
+			marrieConditionText.text = "Tình trạng hôn nhân: " + (currentCharacter.marrieCondition ? "Đã kết hôn" : "Chưa kết hôn");
+			nameOfSoulmate.text = "Tên người thương: " + (string.IsNullOrEmpty(currentCharacter.nameOfSoulmate) ? "Chưa có" : currentCharacter.nameOfSoulmate);
 
 			Debug.Log("Đang hiển thị: " + currentCharacter.name);
 		}
 		else
 		{
 			nameText.text = "HẾT DANH SÁCH";
-			infoText.text = "Không còn ai đợi bên ngoài.";
+			birthDateText.text = "Không còn ai đợi bên ngoài.";
 			characterDisplay.gameObject.SetActive(false);
 			Debug.Log("Đã hết nhân vật trong Queue.");
 		}

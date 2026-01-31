@@ -12,6 +12,8 @@ public class CharacterData : ScriptableObject
 	public bool marrieCondition;
 	public string nameOfSoulmate;
 	public Sprite visual;
+	public Sprite eye;
+	public Sprite mouth;
 	public bool isGuilty;
 
 	[Header("Hội Thoại")]
