@@ -20,7 +20,9 @@ MonoBehaviour:
   marrieCondition: 1
   nameOfSoulmate: "L\xEA Th\u1ECB Tuy\u1EBFt"
   visual: {fileID: 1815655584, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
-  isGuilty: 0
+  eye: {fileID: 730628417, guid: 99263a1a52502d84c8286ff0f06622d9, type: 3}
+  mouth: {fileID: -1234253911, guid: 13c2780147346144bb3cf08defeacbd4, type: 3}
+  isGuilty: 1
   truthSpeechs:
   - "T\xF4i l\xE0 Phan Nh\u1EADt Quang."
   - "T\xF4i sinh ng\xE0y m\xF9ng ch\xEDn th\xE1ng ch\xEDn n\u0103m 1983."
