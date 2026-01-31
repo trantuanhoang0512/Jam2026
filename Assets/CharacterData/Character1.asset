@@ -12,34 +12,31 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e161d1abb1ac4ba4895de278670f0b50, type: 3}
   m_Name: Character1
   m_EditorClassIdentifier: 
-  charName: "Tr\u1EA7n Qu\u1ED1c Huy"
-  birthDay: 01/01/1980
-  address: "Nh\xE0 s\u1ED1 9, \u0111\u01B0\u1EDDng L\xEA Du\u1EA9n"
-  occupation: "T\xE0i x\u1EBF taxi"
-  hobby: "Nghe radio \u0111\xEAm"
+  charName: "Nguy\u1EC5n V\u0103n L\xE2m"
+  birthDay: 12/03/1989
+  address: "S\u1ED1 14, ng\xF5 6 Tr\u1EA7n Ph\xFA"
+  occupation: "Th\u1EE3 \u0111i\u1EC7n"
+  hobby: "Nu\xF4i chim c\u1EA3nh"
   marrieCondition: 1
-  nameOfSoulmate: "V\u0169 Th\u1ECB H\u1EA1nh"
-<<<<<<< HEAD
-  visual: {fileID: 1469494503, guid: ca6140d4d0e018e428e0f7844df21825, type: 3}
-  isGuilty: 1
-=======
-  visual: {fileID: 1932044228, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
+  nameOfSoulmate: "Tr\u1EA7n Th\u1ECB Hoa"
+  visual: {fileID: 432055676, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
   isGuilty: 0
->>>>>>> 16c2a63c05fe742a46294db38abde36c350b3c17
   truthSpeechs:
-  - "T\xF4i l\xE0 Tr\u1EA7n Qu\u1ED1c Huy."
-  - "T\xF4i l\xE0 Tr\u1EA7n Qu\u1ED1c Huy.T\xF4i sinh ng\xE0y m\xF9ng m\u1ED9t th\xE1ng
-    m\u1ED9t n\u0103m 1980."
-  - "T\xF4i \u1EDF nh\xE0 s\u1ED1 9 tr\xEAn \u0111\u01B0\u1EDDng L\xEA Du\u1EA9n."
-  - "T\xF4i ch\u1EA1y taxi, th\u01B0\u1EDDng l\xE0 ca t\u1ED1i."
-  - "T\xF4i hay nghe radio v\xE0o ban \u0111\xEAm."
-  - "T\xF4i \u0111\xE3 c\xF3 gia \u0111\xECnh r\u1ED3i."
-  - "V\u1EE3 t\xF4i t\xEAn l\xE0 V\u0169 Th\u1ECB H\u1EA1nh."
+  - "T\xF4i l\xE0 Nguy\u1EC5n V\u0103n L\xE2m, s\u1ED1ng \u1EDF khu n\xE0y c\u0169ng
+    l\xE2u r\u1ED3i."
+  - "T\xF4i sinh ng\xE0y m\u01B0\u1EDDi hai th\xE1ng ba n\u0103m 1989."
+  - "T\xF4i \u1EDF s\u1ED1 14, trong ng\xF5 6 \u0111\u01B0\u1EDDng Tr\u1EA7n Ph\xFA."
+  - "T\xF4i l\xE0m th\u1EE3 \u0111i\u1EC7n, ch\u1EE7 y\u1EBFu s\u1EEDa \u0111i\u1EC7n
+    d\xE2n d\u1EE5ng."
+  - "T\xF4i th\xEDch nu\xF4i chim c\u1EA3nh, r\u1EA3nh l\xE0 ng\u1ED3i nghe chim
+    h\xF3t."
+  - "T\xF4i c\xF3 gia \u0111\xECnh r\u1ED3i."
+  - "V\u1EE3 t\xF4i t\xEAn l\xE0 Tr\u1EA7n Th\u1ECB Hoa."
   lieSpeechs:
-  - "T\xF4i l\xE0 Tr\u1EA7n V\u0103n Huy."
-  - "T\xF4i sinh n\u0103m 1981."
-  - "T\xF4i \u1EDF cu\u1ED1i \u0111\u01B0\u1EDDng L\xEA Du\u1EA9n."
-  - "T\xF4i l\xE1i xe t\u1EA3i \u0111\u01B0\u1EDDng d\xE0i."
-  - "T\xF4i th\xEDch xem phim khuya."
-  - "T\xF4i v\u1EABn s\u1ED1ng m\u1ED9t m\xECnh."
-  - "V\u1EE3 t\xF4i t\xEAn l\xE0 Lan."
+  - "T\xEAn t\xF4i l\xE0 L\xEA V\u0103n L\xE2m."
+  - "T\xF4i sinh n\u0103m 1988, kh\xF4ng nh\u1EDB r\xF5 ng\xE0y."
+  - "T\xF4i \u1EDF m\u1EB7t \u0111\u01B0\u1EDDng Tr\u1EA7n Ph\xFA."
+  - "T\xF4i l\xE0m b\u1EA3o v\u1EC7 ca \u0111\xEAm."
+  - "T\xF4i th\xEDch ch\u01A1i th\u1EC3 thao."
+  - "T\xF4i v\u1EABn \u0111\u1ED9c th\xE2n."
+  - "V\u1EE3 t\xF4i t\xEAn Mai."
