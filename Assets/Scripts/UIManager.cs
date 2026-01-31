@@ -25,6 +25,12 @@ public class UIManager : MonoBehaviour
 		firstUi.gameObject.SetActive(false);
 		mounthCheckUI.gameObject.SetActive(true);
 	}
-
+	public void OnClickQuit()
+	{
+		askUI.gameObject.SetActive(false);
+		eyeCheckUI.gameObject.SetActive(false);
+		mounthCheckUI.gameObject.SetActive(false);
+		firstUi.gameObject.SetActive(true);
+	}
 
 }
