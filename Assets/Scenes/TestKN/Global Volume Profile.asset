@@ -15,7 +15,7 @@ MonoBehaviour:
   active: 1
   intensity:
     m_OverrideState: 1
-    m_Value: 0.144
+    m_Value: 0.2
   xMultiplier:
     m_OverrideState: 0
     m_Value: 1
@@ -64,6 +64,7 @@ MonoBehaviour:
   - {fileID: 6588470613590518333}
   - {fileID: -689482318196569667}
   - {fileID: 2400804654213897805}
+  - {fileID: 8375058274334353862}
 --- !u!114 &2400804654213897805
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -79,13 +80,13 @@ MonoBehaviour:
   active: 1
   color:
     m_OverrideState: 1
-    m_Value: {r: 0, g: 0, b: 0, a: 1}
+    m_Value: {r: 1, g: 0, b: 0, a: 1}
   center:
     m_OverrideState: 0
     m_Value: {x: 0.5, y: 0.5}
   intensity:
     m_OverrideState: 1
-    m_Value: 0.434
+    m_Value: 0.428
   smoothness:
     m_OverrideState: 0
     m_Value: 0.2
@@ -117,3 +118,37 @@ MonoBehaviour:
   texture:
     m_OverrideState: 1
     m_Value: {fileID: 10912, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!114 &8375058274334353862
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 558a8e2b6826cf840aae193990ba9f2e, type: 3}
+  m_Name: ShadowsMidtonesHighlights
+  m_EditorClassIdentifier: 
+  active: 1
+  shadows:
+    m_OverrideState: 1
+    m_Value: {x: 1, y: 0.9134278, z: 0.9297459, w: 0}
+  midtones:
+    m_OverrideState: 1
+    m_Value: {x: 0.98799443, y: 1, z: 0.9909959, w: 0}
+  highlights:
+    m_OverrideState: 1
+    m_Value: {x: 1, y: 0.8010518, z: 0.83775866, w: 0}
+  shadowsStart:
+    m_OverrideState: 0
+    m_Value: 0
+  shadowsEnd:
+    m_OverrideState: 0
+    m_Value: 0.3
+  highlightsStart:
+    m_OverrideState: 0
+    m_Value: 0.55
+  highlightsEnd:
+    m_OverrideState: 0
+    m_Value: 1
