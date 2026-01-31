@@ -9,6 +9,7 @@ public class UIManager : MonoBehaviour
 	public RectTransform askUI;
 	public RectTransform eyeCheckUI;
 	public RectTransform mounthCheckUI;
+	public RectTransform infoUI;
 
 	public void OnclickIdentity()
 	{
@@ -17,13 +18,17 @@ public class UIManager : MonoBehaviour
 	}
 	public void OnclickEyeCheck()
 	{
-		firstUi.gameObject.SetActive(false);
+		firstUi.gameObject.SetActive(false); 
+		infoUI.gameObject.SetActive(false);
 		eyeCheckUI.gameObject.SetActive(true);
+		eyeCheckUI.GetComponentsInChildren<Image>()[1].sprite = GameController.Instance.currentCharacter.eye;
 	}
 	public void OnclickMouth()
 	{
 		firstUi.gameObject.SetActive(false);
+		infoUI.gameObject.SetActive(false);
 		mounthCheckUI.gameObject.SetActive(true);
+		mounthCheckUI.GetComponentsInChildren<Image>()[1].sprite = GameController.Instance.currentCharacter.mouth;
 	}
 	public void OnClickQuit()
 	{
@@ -31,6 +36,7 @@ public class UIManager : MonoBehaviour
 		eyeCheckUI.gameObject.SetActive(false);
 		mounthCheckUI.gameObject.SetActive(false);
 		firstUi.gameObject.SetActive(true);
+		infoUI.gameObject.SetActive(true);
 	}
 
 }

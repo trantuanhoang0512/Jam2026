@@ -11,6 +11,8 @@ public class CharacterData : ScriptableObject
 	public string hobby;
 	public bool marrieCondition;
 	public string nameOfSoulmate;
+	public string pet;
+	public string fear;
 	public Sprite visual;
 	public Sprite eye;
 	public Sprite mouth;
@@ -19,17 +21,8 @@ public class CharacterData : ScriptableObject
 	[Header("Hội Thoại")]
 	[TextArea(3, 10)] 
 	public List<string> truthSpeechs;
-
-	[TextArea(3, 10)]
-	public List<string> lieSpeechs;
-
 	public string GetTruth(int i)
 	{
 		return truthSpeechs[i];
-	}
-
-	public string GetLie(int i)
-	{
-		return lieSpeechs[i];
 	}
 }
