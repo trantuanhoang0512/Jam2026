@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using System.Threading.Tasks;
 
 public class GameController :Singleton<GameController>
 {
@@ -84,10 +85,21 @@ public class GameController :Singleton<GameController>
 			birthDateText.text = "Không còn ai đợi bên ngoài.";
 			characterDisplay.gameObject.SetActive(false);
 			Debug.Log("Đã hết nhân vật trong Queue.");
+			UnityEngine.SceneManagement.SceneManager.LoadScene("Temp");
+            
+
+            if (badPerson < correctPerson)
+			{
+				UnityEngine.SceneManagement.SceneManager.LoadScene("GoodEnding");
+			}
+			else
+			{
+				UnityEngine.SceneManagement.SceneManager.LoadScene("BadEnding");
+			}
 		}
 	}
-
-	private void PrepareCharacterAnswers()
+    
+    private void PrepareCharacterAnswers()
 	{
 		int i = 0;
 		foreach (var c in currentCharacter.truthSpeechs)
