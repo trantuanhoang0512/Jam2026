@@ -19,7 +19,7 @@ MonoBehaviour:
   hobby: "Xem c\u1EA3i l\u01B0\u01A1ng"
   marrieCondition: 1
   nameOfSoulmate: "\u0110\u1EB7ng V\u0103n Ph\xFAc"
-  visual: {fileID: 1469494503, guid: ca6140d4d0e018e428e0f7844df21825, type: 3}
+  visual: {fileID: 1464949868, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
   isGuilty: 0
   truthSpeechs:
   - "T\xF4i l\xE0 Ng\xF4 Th\u1ECB B\xEDch."
