@@ -12,11 +12,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e161d1abb1ac4ba4895de278670f0b50, type: 3}
   m_Name: Character3
   m_EditorClassIdentifier: 
-  charName: Killer1
-  age: 10
-  occupation: Worker
+  charName: "Ng\xF4 Th\u1ECB B\xEDch"
+  birthDay: 17/09/1975
+  address: "S\u1EA1p s\u1ED1 3, ch\u1EE3 C\u0169"
+  occupation: "Ti\u1EC3u th\u01B0\u01A1ng"
+  hobby: "Xem c\u1EA3i l\u01B0\u01A1ng"
+  marrieCondition: 1
+  nameOfSoulmate: "\u0110\u1EB7ng V\u0103n Ph\xFAc"
   visual: {fileID: 1469494503, guid: ca6140d4d0e018e428e0f7844df21825, type: 3}
   isGuilty: 0
   truthSpeechs:
-  - "\u0111\u1ECBt m\u1EB9 m\xE0y"
-  lieSpeechs: []
+  - "T\xF4i l\xE0 Ng\xF4 Th\u1ECB B\xEDch."
+  - "T\xF4i sinh ng\xE0y m\u01B0\u1EDDi b\u1EA3y th\xE1ng ch\xEDn n\u0103m 1975."
+  - "T\xF4i b\xE1n h\xE0ng \u1EDF s\u1EA1p s\u1ED1 3 trong ch\u1EE3 C\u0169."
+  - "T\xF4i l\xE0 ti\u1EC3u th\u01B0\u01A1ng bu\xF4n b\xE1n ngo\xE0i ch\u1EE3."
+  - "T\xF4i th\xEDch xem c\u1EA3i l\u01B0\u01A1ng v\xE0o bu\u1ED5i t\u1ED1i."
+  - "T\xF4i \u0111\xE3 c\xF3 ch\u1ED3ng r\u1ED3i."
+  - "\xD4ng x\xE3 t\xF4i t\xEAn l\xE0 Ph\xFAc."
+  lieSpeechs:
+  - "T\xF4i l\xE0 Nguy\u1EC5n Th\u1ECB B\xEDch."
+  - "T\xF4i sinh n\u0103m 1978."
+  - "T\xF4i b\xE1n \u1EDF s\u1EA1p s\u1ED1 5."
+  - "T\xF4i l\xE0m c\xF4ng nh\xE2n may."
+  - "T\xF4i hay nghe nh\u1EA1c tr\u1EBB."
+  - "T\xF4i v\u1EABn \u0111\u1ED9c th\xE2n."
+  - "T\xF4i v\u1EABn \u0111\u1ED9c th\xE2n."

@@ -29,7 +29,7 @@ public class GameController: MonoBehaviour
 			// Cập nhật UI với dữ liệu của nhân vật
 			characterDisplay.sprite = currentCharacter.visual;
 			nameText.text = "Tên: " + currentCharacter.name;
-			infoText.text = "Tuổi: " + currentCharacter.age + "\nNghề: " + currentCharacter.occupation;
+			infoText.text = "Tuổi: " + currentCharacter.birthDay + "\nNghề: " + currentCharacter.occupation;
 
 			Debug.Log("Đang hiển thị: " + currentCharacter.name);
 		}

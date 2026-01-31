@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e161d1abb1ac4ba4895de278670f0b50, type: 3}
+  m_Name: Character25
+  m_EditorClassIdentifier: 
+  charName: "Mai Th\u1ECB Thu"
+  birthDay: 21/08/1989
+  address: "Nh\xE0 s\u1ED1 6, h\u1EBBm Tre"
+  occupation: "Gi\u1EEF tr\u1EBB"
+  hobby: "K\u1EC3 chuy\u1EC7n cho tr\u1EBB em"
+  marrieCondition: 0
+  nameOfSoulmate: 
+  visual: {fileID: 1469494503, guid: ca6140d4d0e018e428e0f7844df21825, type: 3}
+  isGuilty: 0
+  truthSpeechs:
+  - "T\xF4i l\xE0 Mai Th\u1ECB Thu."
+  - "T\xF4i sinh ng\xE0y hai m\u01B0\u01A1i m\u1ED1t th\xE1ng t\xE1m n\u0103m 1989."
+  - "T\xF4i \u1EDF nh\xE0 s\u1ED1 6 trong h\u1EBBm Tre."
+  - "T\xF4i nh\u1EADn gi\u1EEF tr\u1EBB t\u1EA1i nh\xE0."
+  - "T\xF4i th\xEDch k\u1EC3 chuy\u1EC7n cho m\u1EA5y b\xE9 nghe."
+  - "T\xF4i ch\u01B0a k\u1EBFt h\xF4n."
+  - "T\xF4i ch\u01B0a c\xF3 ch\u1ED3ng."
+  lieSpeechs:
+  - "T\xF4i t\xEAn l\xE0 Mai Thu Th\u1ECB."
+  - "T\xF4i sinh n\u0103m 1992."
+  - "T\xF4i \u1EDF chung c\u01B0."
+  - "T\xF4i l\xE0m gi\xE1o vi\xEAn m\u1EA7m non."
+  - "T\xF4i th\xEDch v\u1EBD tranh."
+  - "T\xF4i \u0111\xE3 l\u1EADp gia \u0111\xECnh."
+  - "Ch\u1ED3ng t\xF4i t\xEAn l\xE0 Nam."

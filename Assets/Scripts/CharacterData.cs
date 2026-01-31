@@ -5,10 +5,12 @@ using UnityEngine;
 public class CharacterData : ScriptableObject
 {
 	public string charName; // Tránh trùng tên với biến 'name' mặc định của Object
-	public int age;
+	public string birthDay;
+	public string address;
 	public string occupation;
 	public string hobby;
-	public string marrieCondition;
+	public bool marrieCondition;
+	public string nameOfSoulmate;
 	public Sprite visual;
 	public bool isGuilty;
 

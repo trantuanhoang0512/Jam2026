@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e161d1abb1ac4ba4895de278670f0b50, type: 3}
+  m_Name: Character45
+  m_EditorClassIdentifier: 
+  charName: "Tr\u1EA7n Minh Tu\u1EA5n"
+  birthDay: 26/05/1983
+  address: "9 V\xF5 Th\u1ECB S\xE1u, qu\u1EADn 3 "
+  occupation: "Th\u1EE3 s\u1EEDa xe m\xE1y"
+  hobby: "Lau ch\xF9i v\xE0 b\u1EA3o d\u01B0\u1EE1ng xe"
+  marrieCondition: 1
+  nameOfSoulmate: "Ph\u1EA1m Th\u1ECB H\u1ED3ng"
+  visual: {fileID: 1469494503, guid: ca6140d4d0e018e428e0f7844df21825, type: 3}
+  isGuilty: 0
+  truthSpeechs:
+  - "T\xF4i t\xEAn l\xE0 Tr\u1EA7n Minh Tu\u1EA5n."
+  - "T\xF4i sinh ng\xE0y hai m\u01B0\u01A1i s\xE1u th\xE1ng n\u0103m n\u0103m 1983."
+  - "T\xF4i \u1EDF s\u1ED1 9 \u0111\u01B0\u1EDDng V\xF5 Th\u1ECB S\xE1u, qu\u1EADn
+    3."
+  - "T\xF4i l\xE0m ngh\u1EC1 s\u1EEDa xe m\xE1y."
+  - "T\xF4i th\xEDch lau ch\xF9i v\xE0 b\u1EA3o d\u01B0\u1EE1ng xe cho s\u1EA1ch
+    s\u1EBD."
+  - "T\xF4i \u0111\xE3 c\xF3 v\u1EE3 r\u1ED3i."
+  - "V\u1EE3 t\xF4i t\xEAn l\xE0 Ph\u1EA1m Th\u1ECB H\u1ED3ng."
+  lieSpeechs:
+  - "T\xF4i t\xEAn l\xE0 Tr\u1EA7n V\u0103n Tu\u1EA5n."
+  - "T\xF4i sinh n\u0103m 1986."
+  - "T\xF4i \u1EDF qu\u1EADn Ph\xFA Nhu\u1EADn."
+  - "T\xF4i l\xE0m th\u1EE3 s\u1EEDa \xF4 t\xF4."
+  - "T\xF4i th\xEDch \u0111\u1ED9 xe ph\xE2n kh\u1ED1i l\u1EDBn."
+  - "T\xF4i ch\u01B0a k\u1EBFt h\xF4n."
+  - "V\u1EE3 t\xF4i t\xEAn l\xE0 Ph\u01B0\u01A1ng."

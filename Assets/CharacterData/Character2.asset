@@ -12,12 +12,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e161d1abb1ac4ba4895de278670f0b50, type: 3}
   m_Name: Character2
   m_EditorClassIdentifier: 
-  charName: Killer1
-  age: 10
-  occupation: Worker
-  visual: {fileID: 1651382574, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
+  charName: "L\xEA Minh T\xFA"
+  birthDay: 23/06/1991
+  address: "K\xFD t\xFAc x\xE1 khu B"
+  occupation: "Sinh vi\xEAn cao h\u1ECDc"
+  hobby: "Ghi ch\xE9p nh\u1EADt k\xFD"
+  marrieCondition: 0
+  nameOfSoulmate: 
+  visual: {fileID: 1469494503, guid: ca6140d4d0e018e428e0f7844df21825, type: 3}
   isGuilty: 0
   truthSpeechs:
-  - "\u0111\u1ECBt m\u1EB9 m\xE0y"
-  - "m\xE1u l\xF2n"
-  lieSpeechs: []
+  - "T\xF4i l\xE0 L\xEA Minh T\xFA."
+  - "T\xF4i sinh ng\xE0y hai m\u01B0\u01A1i ba th\xE1ng s\xE1u n\u0103m 1991."
+  - "T\xF4i \u0111ang \u1EDF k\xFD t\xFAc x\xE1 khu B."
+  - "T\xF4i \u0111ang h\u1ECDc cao h\u1ECDc."
+  - "T\xF4i c\xF3 th\xF3i quen ghi ch\xE9p nh\u1EADt k\xFD m\u1ED7i ng\xE0y."
+  - "T\xF4i ch\u01B0a k\u1EBFt h\xF4n. \t"
+  - "T\xF4i ch\u01B0a c\xF3 v\u1EE3."
+  lieSpeechs:
+  - "T\xF4i l\xE0 L\xEA Minh Tu\u1EA5n."
+  - "T\xF4i sinh n\u0103m 1990."
+  - "T\xF4i \u1EDF chung c\u01B0 g\u1EA7n tr\u01B0\u1EDDng."
+  - "T\xF4i l\xE0 gi\u1EA3ng vi\xEAn."
+  - "T\xF4i th\xEDch ch\u01A1i th\u1EC3 thao."
+  - "T\xF4i l\u1EADp gia \u0111\xECnh t\u1EEB n\u0103m ngo\xE1i."
+  - "T\xF4i k\u1EBFt h\xF4n v\u1EDBi ch\u1ECB H\u01B0\u01A1ng."
