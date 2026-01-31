@@ -304,7 +304,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 250, y: 80}
+  m_SizeDelta: {x: 306, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &65135540
 MonoBehaviour:
@@ -970,7 +970,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 250, y: 80}
+  m_SizeDelta: {x: 306, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &336017398
 MonoBehaviour:
@@ -1424,8 +1424,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000053406, y: 118.69}
-  m_SizeDelta: {x: 1220.2, y: 1013.02}
+  m_AnchoredPosition: {x: -0.000053406, y: 75}
+  m_SizeDelta: {x: 1220.2, y: 879.26}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &488890344
 MonoBehaviour:
@@ -2149,7 +2149,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 250, y: 80}
+  m_SizeDelta: {x: 306, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &645655262
 MonoBehaviour:
@@ -2228,7 +2228,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 250, y: 80}
+  m_SizeDelta: {x: 306, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &670526230
 MonoBehaviour:
@@ -2536,7 +2536,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 250, y: 80}
+  m_SizeDelta: {x: 306, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &751224655
 MonoBehaviour:
@@ -3011,7 +3011,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 250, y: 80}
+  m_SizeDelta: {x: 306, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &977836364
 MonoBehaviour:
@@ -3090,7 +3090,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 250, y: 80}
+  m_SizeDelta: {x: 306, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &989908586
 MonoBehaviour:
@@ -3837,7 +3837,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: 31.099976, y: 0}
+  m_AnchoredPosition: {x: 31.100098, y: 0}
   m_SizeDelta: {x: -62.19999, y: 150}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &1319664447
@@ -4304,7 +4304,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 250, y: 80}
+  m_SizeDelta: {x: 306, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1396773980
 MonoBehaviour:
@@ -4507,7 +4507,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 250, y: 80}
+  m_SizeDelta: {x: 306, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1511574860
 MonoBehaviour:
@@ -5249,33 +5249,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: f366acbcad0dab94796bce4541e5487c, type: 2}
   - {fileID: 11400000, guid: 37c30256b15940542b1bb1b43da3acd3, type: 2}
   - {fileID: 11400000, guid: afbf14f518d1efa4ea13befeb385a055, type: 2}
-  - {fileID: 11400000, guid: b5fedcd3166056a4baa580c217809bed, type: 2}
-  - {fileID: 11400000, guid: d11c4f46039396642a4e76da21ec0360, type: 2}
-  - {fileID: 11400000, guid: 71ef47889d34c3940a7fa045c60e67d0, type: 2}
-  - {fileID: 11400000, guid: e9ae34ca08cff1749a4b215094ce045f, type: 2}
-  - {fileID: 11400000, guid: 005243c8b581ca640b3c22dbd5028ed8, type: 2}
-  - {fileID: 11400000, guid: 14df06b2a7ea73243bd1668822b106b7, type: 2}
-  - {fileID: 11400000, guid: e48413a12848e9442b61245f8d3fa1ac, type: 2}
-  - {fileID: 11400000, guid: 3ba51ea61edf7db4694dd321434370c0, type: 2}
-  - {fileID: 11400000, guid: 810932eb65dee4345a94e13e3ef2633f, type: 2}
-  - {fileID: 11400000, guid: d7d20516e115bcf40a888fed854c7629, type: 2}
-  - {fileID: 11400000, guid: c1bef1fdd8088f2459613ba65c01f433, type: 2}
-  - {fileID: 11400000, guid: ef9638790105b3f4191861f6d305a3b8, type: 2}
-  - {fileID: 11400000, guid: ce32014ef0056d64abbada191c510c54, type: 2}
-  - {fileID: 11400000, guid: caa980d68f78cd740b75de1b6484c479, type: 2}
-  - {fileID: 11400000, guid: b6b1bb7891b60fc4282eb09708dee312, type: 2}
-  - {fileID: 11400000, guid: 42042bd2c47e8ae43a5596a7b3f2234b, type: 2}
-  - {fileID: 11400000, guid: d063b7b090eb9ef46b6712c8c1706046, type: 2}
-  - {fileID: 11400000, guid: 47bfff96998cac7459c2a9a978f33b51, type: 2}
-  - {fileID: 11400000, guid: 353d2862f8e6ec745ad95d873e6097d8, type: 2}
-  - {fileID: 11400000, guid: 6b38ad901ac227049a103e099204adca, type: 2}
-  - {fileID: 11400000, guid: 00e4105095820ce4d8028f25177688e9, type: 2}
-  - {fileID: 11400000, guid: 630fcf2295342034983886743e93a5db, type: 2}
-  - {fileID: 11400000, guid: b0a3c93b1658f644086716797f7f6c2c, type: 2}
-  - {fileID: 11400000, guid: 53df80bb213149b4ab1baf0598179d5e, type: 2}
-  - {fileID: 11400000, guid: 024afa7de811f224ba08d0947a7c7ea4, type: 2}
-  - {fileID: 11400000, guid: 4e0317c894ffc7140a6db1cdd14e5223, type: 2}
-  - {fileID: 11400000, guid: 4240ad583a8626447838df52fe6f9e69, type: 2}
 --- !u!1 &2031097568
 GameObject:
   m_ObjectHideFlags: 0
