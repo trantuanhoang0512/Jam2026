@@ -26,7 +26,7 @@ MonoBehaviour:
   mouth: {fileID: 2139072453, guid: 13c2780147346144bb3cf08defeacbd4, type: 3}
   isGuilty: 0
   truthSpeechs:
-  - "T\xF4i l\xE0 Nguy\u1EC5n V\u0103n L\xE2m, s\u1ED1ng \u1EDF khu n\xE0y c\u0169ng
+  - "T\xF4i l\xE0 Nguy\u1EC5n V\u0103n Anh, s\u1ED1ng \u1EDF khu n\xE0y c\u0169ng
     l\xE2u r\u1ED3i."
   - "T\xF4i sinh ng\xE0y m\u01B0\u1EDDi hai th\xE1ng ba n\u0103m 1989."
   - "T\xF4i \u1EDF s\u1ED1 8 \u0111\u01B0\u1EDDng Tr\u1EA7n Ph\xFA."
