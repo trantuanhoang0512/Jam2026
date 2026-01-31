@@ -836,7 +836,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 14.21}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: -48.099976, y: -83.54001}
+  m_AnchoredPosition: {x: -48.099945, y: -83.54001}
   m_SizeDelta: {x: 550, y: 550}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &283859977
@@ -2782,6 +2782,7 @@ MonoBehaviour:
   eyeCheckUI: {fileID: 1287382404}
   mounthCheckUI: {fileID: 1892373066}
   infoUI: {fileID: 911314751}
+  diaText: {fileID: 1319664447}
 --- !u!1 &911314750
 GameObject:
   m_ObjectHideFlags: 0
@@ -5524,7 +5525,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 629c81c9d8075e14c8d988b485489b09, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  currentState: 0
 --- !u!1 &2072400973
 GameObject:
   m_ObjectHideFlags: 0

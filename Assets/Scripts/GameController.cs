@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class GameController : Singleton<GameController>
+public class GameController :Singleton<GameController>
 {
 	public CharacterQueueManager queueManager;
 	[Header("UI References")]
@@ -47,11 +47,13 @@ public class GameController : Singleton<GameController>
 				correctPerson++;
 			}
 		}
+		UIManager.Instance.ResetUI();
 		NextPerson();
 	}
 
 	public void OnClickGetOut()
 	{
+		UIManager.Instance.ResetUI();
 		NextPerson();
 	}
 	public void NextPerson()
