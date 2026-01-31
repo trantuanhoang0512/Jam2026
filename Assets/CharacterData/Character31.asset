@@ -19,7 +19,7 @@ MonoBehaviour:
   hobby: "Ghi ch\xE9p s\u1ED5 s\xE1ch"
   marrieCondition: 1
   nameOfSoulmate: "Ph\u1EA1m Th\u1ECB \u0110\xE0o"
-  visual: {fileID: 1469494503, guid: ca6140d4d0e018e428e0f7844df21825, type: 3}
+  visual: {fileID: 647568444, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
   isGuilty: 0
   truthSpeechs:
   - "T\xF4i l\xE0 Ng\xF4 V\u0103n L\u1ED9c."

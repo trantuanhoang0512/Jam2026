@@ -19,7 +19,7 @@ MonoBehaviour:
   hobby: "L\xE0m \u0111\u1ED3 kim lo\u1EA1i nh\u1ECF"
   marrieCondition: 1
   nameOfSoulmate: "\u0110\u1ED7 Th\u1ECB Thanh"
-  visual: {fileID: 1469494503, guid: ca6140d4d0e018e428e0f7844df21825, type: 3}
+  visual: {fileID: -1883851794, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
   isGuilty: 0
   truthSpeechs:
   - "T\xF4i l\xE0 Nguy\u1EC5n \u0110\u1EE9c Th\u1EAFng."

@@ -19,7 +19,7 @@ MonoBehaviour:
   hobby: "U\u1ED1ng tr\xE0 v\xE0 nghe radio"
   marrieCondition: 1
   nameOfSoulmate: "Tr\u1EA7n Th\u1ECB Hoa"
-  visual: {fileID: 1469494503, guid: ca6140d4d0e018e428e0f7844df21825, type: 3}
+  visual: {fileID: -954215060, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
   isGuilty: 0
   truthSpeechs:
   - "T\xF4i t\xEAn l\xE0 Ph\u1EA1m Qu\u1ED1c D\u0169ng."

@@ -19,7 +19,7 @@ MonoBehaviour:
   hobby: "Nu\xF4i chim c\u1EA3nh"
   marrieCondition: 1
   nameOfSoulmate: "Tr\u1EA7n Th\u1ECB Hoa"
-  visual: {fileID: -558271561, guid: ca6140d4d0e018e428e0f7844df21825, type: 3}
+  visual: {fileID: -140384706, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
   isGuilty: 0
   truthSpeechs:
   - "T\xF4i l\xE0 Nguy\u1EC5n V\u0103n L\xE2m, s\u1ED1ng \u1EDF khu n\xE0y c\u0169ng

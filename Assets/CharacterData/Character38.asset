@@ -19,7 +19,7 @@ MonoBehaviour:
   hobby: "T\u01B0\u1EDBi c\xE2y"
   marrieCondition: 1
   nameOfSoulmate: "L\u01B0u Th\u1ECB Mai"
-  visual: {fileID: 1469494503, guid: ca6140d4d0e018e428e0f7844df21825, type: 3}
+  visual: {fileID: -1003801905, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
   isGuilty: 0
   truthSpeechs:
   - "T\xF4i l\xE0 Phan V\u0103n C\u01B0\u1EDDng."
