@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e161d1abb1ac4ba4895de278670f0b50, type: 3}
+  m_Name: Character12
+  m_EditorClassIdentifier: 
+  charName: "Tr\u1EA7n M\u1EF9 Linh"
+  birthDay: 03/01/2000
+  address: "Nh\xE0 s\u1ED1 7, \u0111\u01B0\u1EDDng L\xEA H\u1ED3ng Phong"
+  occupation: "Sinh vi\xEAn"
+  hobby: "V\u1EBD tranh m\xE0u n\u01B0\u1EDBc"
+  marrieCondition: 0
+  nameOfSoulmate: 
+  pet: "Ch\xF3 shiba, m\u1EB7t hay cau c\xF3, gh\xE9t ng\u01B0\u1EDDi l\u1EA1"
+  fear: "S\u1EE3 ng\u01B0\u1EDDi l\u1EA1 nh\xECn ch\u1EB1m ch\u1EB1m"
+  visual: {fileID: 1439317223, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
+  eye: {fileID: 1954379421, guid: 99263a1a52502d84c8286ff0f06622d9, type: 3}
+  mouth: {fileID: 1832490535, guid: 13c2780147346144bb3cf08defeacbd4, type: 3}
+  isGuilty: 0
+  truthSpeechs:
+  - "T\xF4i l\xE0 Tr\u1EA7n M\u1EF9 Linh."
+  - "T\xF4i sinh ng\xE0y m\xF9ng ba th\xE1ng m\u1ED9t n\u0103m 2000."
+  - "T\xF4i s\u1ED1ng \u1EDF s\u1ED1 7 \u0111\u01B0\u1EDDng L\xEA H\u1ED3ng Phong."
+  - "Hi\u1EC7n t\u1EA1i t\xF4i \u0111ang l\xE0 sinh vi\xEAn."
+  - "T\xF4i th\xEDch v\u1EBD tranh m\xE0u n\u01B0\u1EDBc l\xFAc r\u1EA3nh."
+  - "Hi\u1EC7n t\u1EA1i t\xF4i ch\u01B0a k\u1EBFt h\xF4n."
+  - "T\xF4i ch\u01B0a c\xF3 ch\u1ED3ng."
+  - "Con shiba nh\xE0 t\xF4i nh\xECn l\xFAc n\xE0o c\u0169ng cau c\xF3, h\u1EC5 g\u1EB7p
+    ng\u01B0\u1EDDi l\u1EA1 l\xE0 s\u1EE7a li\u1EC1n."
+  - "T\xF4i r\u1EA5t gh\xE9t khi c\xF3 ng\u01B0\u1EDDi l\u1EA1 nh\xECn ch\u1EB1m
+    ch\u1EB1m v\xE0o m\xECnh m\xE0 kh\xF4ng n\xF3i g\xEC."

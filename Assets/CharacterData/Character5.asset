@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e161d1abb1ac4ba4895de278670f0b50, type: 3}
+  m_Name: Character5
+  m_EditorClassIdentifier: 
+  charName: "Ph\u1EA1m Th\u1ECB Ng\u1ECDc"
+  birthDay: 08/11/1994
+  address: "Chung c\u01B0 H\u1ED3ng B\xE0ng, ph\xF2ng 502"
+  occupation: "Nh\xE2n vi\xEAn v\u0103n ph\xF2ng"
+  hobby: "S\u01B0u t\u1EA7m n\u1EBFn th\u01A1m"
+  marrieCondition: 0
+  nameOfSoulmate: 
+  pet: "C\xE1 v\xE0ng, nu\xF4i trong b\u1EC3 k\xEDnh nh\u1ECF"
+  fear: "S\u1EE3 c\u0103ng th\u1EB3ng k\xE9o d\xE0i"
+  visual: {fileID: 1452207740, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
+  eye: {fileID: 730628417, guid: 99263a1a52502d84c8286ff0f06622d9, type: 3}
+  mouth: {fileID: 1832490535, guid: 13c2780147346144bb3cf08defeacbd4, type: 3}
+  isGuilty: 0
+  truthSpeechs:
+  - "T\xF4i l\xE0 Ph\u1EA1m Th\u1ECB Ng\u1ECDc."
+  - "T\xF4i sinh ng\xE0y m\xF9ng t\xE1m th\xE1ng m\u01B0\u1EDDi m\u1ED9t n\u0103m
+    1994."
+  - "T\xF4i \u1EDF chung c\u01B0 H\u1ED3ng B\xE0ng, ph\xF2ng 502."
+  - "T\xF4i l\xE0m nh\xE2n vi\xEAn v\u0103n ph\xF2ng."
+  - "T\xF4i th\xEDch s\u01B0u t\u1EA7m n\u1EBFn th\u01A1m v\xEC m\u1ED7i m\xF9i c\xF3
+    c\u1EA3m gi\xE1c kh\xE1c nhau."
+  - "T\xF4i v\u1EABn \u0111\u1ED9c th\xE2n."
+  - "T\xF4i ch\u01B0a c\xF3 ng\u01B0\u1EDDi k\u1EBFt h\xF4n c\xF9ng."
+  - "T\xF4i d\u1EF1 \u0111\u1ECBnh s\u1EBD mua th\xEAm v\xE0i ch\xFA r\xF9a"
+  - "T\xF4i s\u1EE3 \u0111\u1EA7u t\xF4i s\u1EBD b\u1ECB n\u1ED5 tung m\u1ED9t l\xFAc
+    n\xE0o \u0111\xF3."

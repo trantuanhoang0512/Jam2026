@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e161d1abb1ac4ba4895de278670f0b50, type: 3}
+  m_Name: Character8
+  m_EditorClassIdentifier: 
+  charName: "Ho\xE0ng \u0110\u1EE9c Long"
+  birthDay: 30/12/1987
+  address: "Nh\xE0 tr\u1ECD cu\u1ED1i h\u1EBBm 22"
+  occupation: "Th\u1EE3 s\u1EEDa kh\xF3a"
+  hobby: "S\u01B0u t\u1EA7m ch\xECa kh\xF3a c\u0169"
+  marrieCondition: 0
+  nameOfSoulmate: 
+  pet: "Ch\xF3 poodle nh\u1ECF, l\xF4ng xo\u0103n, r\u1EA5t s\u1EE3 m\u01B0a"
+  fear: "S\u1EE3 kh\xF4ng gian k\xEDn"
+  visual: {fileID: 1341192027, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
+  eye: {fileID: -1539252571, guid: 99263a1a52502d84c8286ff0f06622d9, type: 3}
+  mouth: {fileID: 2139072453, guid: 13c2780147346144bb3cf08defeacbd4, type: 3}
+  isGuilty: 1
+  truthSpeechs:
+  - "T\xF4i l\xE0 Ho\xE0ng \u0110\u1EE9c Long."
+  - "T\xF4i sinh ng\xE0y ba m\u01B0\u01A1i th\xE1ng m\u01B0\u1EDDi hai n\u0103m 1978."
+  - "T\xF4i \u1EDF nh\xE0 tr\u1ECD cu\u1ED1i h\u1EBBm 22."
+  - "T\xF4i l\xE0m ngh\u1EC1 s\u1EEDa kh\xF3a."
+  - "T\xF4i th\xEDch ki\u1EBFm ti\u1EC1n"
+  - "T\xF4i ch\u01B0a l\u1EADp gia \u0111\xECnh."
+  - "T\xF4i ch\u01B0a c\xF3 v\u1EE3."
+  - "Nh\xE0 t\xF4i kh\xF4ng nu\xF4i con g\xEC c\u1EA3."
+  - "T\xF4i s\u1EE3 b\u1ECB m\u1EA5t h\u1EBFt ti\u1EC1n b\u1EA1c."

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e161d1abb1ac4ba4895de278670f0b50, type: 3}
+  m_Name: Character16
+  m_EditorClassIdentifier: 
+  charName: "Phan Nh\u1EADt Quang"
+  birthDay: 09/09/1983
+  address: "Nh\xE0 c\u1EA5p 4 cu\u1ED1i \u0111\u01B0\u1EDDng B\u1EDD K\xE8"
+  occupation: "L\xE1i xe t\u1EA3i"
+  hobby: "S\u1EEDa xe l\xFAc r\u1EA3nh"
+  marrieCondition: 1
+  nameOfSoulmate: "L\xEA Th\u1ECB Tuy\u1EBFt"
+  pet: "Ch\xF3 corgi, ch\xE2n ng\u1EAFn, ch\u1EA1y r\u1EA5t nhanh"
+  fear: "S\u1EE3 b\u1ECB r\u01B0\u1EE3t \u0111u\u1ED5i"
+  visual: {fileID: 1815655584, guid: 25fd0cd96a744df4c9b3ac58d83aaffe, type: 3}
+  eye: {fileID: -344166281, guid: 99263a1a52502d84c8286ff0f06622d9, type: 3}
+  mouth: {fileID: 291709328, guid: 13c2780147346144bb3cf08defeacbd4, type: 3}
+  isGuilty: 1
+  truthSpeechs:
+  - "T\xF4i l\xE0 Phan Nh\u1EADt Quang."
+  - "T\xF4i sinh n\u0103m 1983."
+  - "T\xF4i s\u1ED1ng \u1EDF c\u0103n nh\xE0 c\u1EA5p 4 cu\u1ED1i \u0111\u01B0\u1EDDng
+    B\u1EDD K\xE8."
+  - "T\xF4i l\xE0m vi\u1EC7c b\xE1n th\u1EDDi gian."
+  - "T\xF4i th\xEDch ng\u1EE7."
+  - "T\xF4i \u0111\xE3 l\u1EADp gia \u0111\xECnh."
+  - "V\u1EE3 t\xF4i t\xEAn l\xE0 Tuy\u1EBFt."
+  - "T\xF4i nu\xF4i m\u1ED9t con ch\xF3 nh\u1ECF ch\u1EA1y nhanh."
+  - "T\xF4i s\u1EE3 ai \u0111\xF3 l\xE9n gi\u1EBFt m\xECnh l\xFAc ng\u1EE7."
