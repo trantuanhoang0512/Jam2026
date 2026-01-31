@@ -1,19 +1,22 @@
-﻿using UnityEngine;
+﻿using System;
+using System.Collections.Generic;
+using UnityEngine;
 using UnityEngine.UI;
 
-public class GameController: MonoBehaviour
+public class GameController : Singleton<GameController>
 {
 	public CharacterQueueManager queueManager;
 	[Header("UI References")]
 	public Image characterDisplay;
 	public Text nameText;
 	public Text infoText;
-	public CharacterData currentCharacter; // Nhân vật hiện tại đang đứng trước mặt
+	public CharacterData currentCharacter;
 
 	[Header("UI References")]
-	public Text dialogueText; // Ô text để hiện lời thoại
+	public Text dialogueText;
 
-	private int currentDialogueIndex = 0; // Biến đếm câu thoại
+	private int currentDialogueIndex = 0;
+	public string[] preparedAnswers = new string[7];
 
 	void Start()
 	{
@@ -26,7 +29,11 @@ public class GameController: MonoBehaviour
 
 		if (currentCharacter != null)
 		{
-			// Cập nhật UI với dữ liệu của nhân vật
+			PrepareCharacterAnswers();
+			for (int i = 0; i < 7; i++)
+			{
+				Debug.Log("Câu trả lời " + i + ": " + preparedAnswers[i]);
+			}
 			characterDisplay.sprite = currentCharacter.visual;
 			nameText.text = "Tên: " + currentCharacter.name;
 			infoText.text = "Tuổi: " + currentCharacter.birthDay + "\nNghề: " + currentCharacter.occupation;
@@ -35,40 +42,97 @@ public class GameController: MonoBehaviour
 		}
 		else
 		{
-			// Khi hết nhân vật
 			nameText.text = "HẾT DANH SÁCH";
 			infoText.text = "Không còn ai đợi bên ngoài.";
-			characterDisplay.gameObject.SetActive(false); // Ẩn ảnh đi
+			characterDisplay.gameObject.SetActive(false);
 			Debug.Log("Đã hết nhân vật trong Queue.");
 		}
 	}
 
-	// Hàm này sẽ gán vào nút bấm "DiaTest" của bạn
 	public void OnClickDiaTest()
 	{
 		if (currentCharacter == null) return;
 
-		// Lấy danh sách câu trả lời đúng từ nhân vật hiện tại
 		var speeches = currentCharacter.truthSpeechs;
 
 		if (speeches != null && speeches.Count > 0)
 		{
-			// 1. Hiển thị câu thoại tại vị trí index hiện tại
 			dialogueText.text = speeches[currentDialogueIndex];
 
-			// 2. Tăng index lên để lần sau bấm sẽ ra câu tiếp theo
 			currentDialogueIndex++;
 
-			// 3. Kiểm tra nếu đi hết danh sách thì quay lại từ đầu (Vòng lặp)
 			if (currentDialogueIndex >= speeches.Count)
 			{
 				currentDialogueIndex = 0;
-				// Hoặc bạn có thể để thông báo "Hết câu hỏi rồi" tùy ý bạn
 			}
 		}
 		else
 		{
 			dialogueText.text = "Nhân vật này không có gì để nói.";
+		}
+	}
+	public void PrepareCharacterAnswers()
+	{
+		for (int i = 0; i < 7; i++)
+		{
+			preparedAnswers[i] = "";
+		}
+
+		if (currentCharacter == null) return;
+
+		if (currentCharacter.isGuilty)
+		{
+			int numberOflies = UnityEngine.Random.Range(1, 5);
+			for (int i = 0; i < numberOflies; i++)
+			{
+				int l = UnityEngine.Random.Range(0, 7);
+				if (preparedAnswers[l] != "")
+				{
+					i--;
+					continue;
+				}
+				string lie = currentCharacter.GetLie(l);
+				preparedAnswers[l] = lie;
+			}
+			int numberOfTruths = 7 - numberOflies;
+			for (int i = 0; i < numberOfTruths; i++)
+			{
+				int t = UnityEngine.Random.Range(0, 7);
+				if (preparedAnswers[t] != "")
+				{
+					i--;
+					continue;
+				}
+				string truth = currentCharacter.GetTruth(t);
+				preparedAnswers[t] = truth;
+			}
+		}
+		else
+		{
+			int numberOflies = UnityEngine.Random.Range(1, 4);
+			for (int i = 0; i < numberOflies; i++)
+			{
+				int l = UnityEngine.Random.Range(0, 7);
+				if (preparedAnswers[l] != "")
+				{
+					i--;
+					continue;
+				}
+				string lie = currentCharacter.GetLie(l);
+				preparedAnswers[l] = lie;
+			}
+			int numberOfTruths = 7 - numberOflies;
+			for (int i = 0; i < numberOfTruths; i++)
+			{
+				int t = UnityEngine.Random.Range(0, 7);
+				if (preparedAnswers[t] != "")
+				{
+					i--;
+					continue;
+				}
+				string truth = currentCharacter.GetTruth(t);
+				preparedAnswers[t] = truth;
+			}
 		}
 	}
 }

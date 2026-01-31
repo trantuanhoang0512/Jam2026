@@ -4,7 +4,7 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "NewCharacter", menuName = "Game/Character Data")]
 public class CharacterData : ScriptableObject
 {
-	public string charName; // Tránh trùng tên với biến 'name' mặc định của Object
+	public string charName; 
 	public string birthDay;
 	public string address;
 	public string occupation;
@@ -15,22 +15,19 @@ public class CharacterData : ScriptableObject
 	public bool isGuilty;
 
 	[Header("Hội Thoại")]
-	[TextArea(3, 10)] // Giúp ô nhập liệu to và dễ nhìn hơn
+	[TextArea(3, 10)] 
 	public List<string> truthSpeechs;
 
 	[TextArea(3, 10)]
 	public List<string> lieSpeechs;
 
-	// Hàm bổ trợ để lấy ngẫu nhiên một câu thoại
-	public string GetRandomTruth()
+	public string GetTruth(int i)
 	{
-		if (truthSpeechs.Count == 0) return "...";
-		return truthSpeechs[Random.Range(0, truthSpeechs.Count)];
+		return truthSpeechs[i];
 	}
 
-	public string GetRandomLie()
+	public string GetLie(int i)
 	{
-		if (lieSpeechs.Count == 0) return "...";
-		return lieSpeechs[Random.Range(0, lieSpeechs.Count)];
+		return lieSpeechs[i];
 	}
 }
